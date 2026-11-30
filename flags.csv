@@ -1,0 +1,403 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S01,rh_pct,2025-03-01 00:00,2025-04-11 23:50,persistent_difference_unverified,keep,median residual to peers +9.00 units. Siting and calibration cannot be separated; retained but not verified. Report separately from network averages.
+S01,temp_c,2025-03-01 00:00,2025-04-11 23:50,persistent_difference_unverified,keep,median residual to peers -2.00 units. Siting and calibration cannot be separated; retained but not verified. Report separately from network averages.
+S01,wind_dir_deg,2025-03-01 00:00,2025-04-11 23:50,persistent_difference_unverified,keep,median residual to peers +37.07 units. Siting and calibration cannot be separated; retained but not verified. Report separately from network averages.
+S01,wind_kmh,2025-03-01 00:00,2025-04-11 23:50,persistent_difference_unverified,keep,median residual to peers +0.47 log ratio. Siting and calibration cannot be separated; retained but not verified. Report separately from network averages.
+S01,all,2025-03-01 15:00,2025-03-01 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-02 00:00,2025-03-02 06:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-02 15:00,2025-03-02 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-03 00:00,2025-03-03 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-03 15:00,2025-03-03 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-07 11:00,2025-03-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-08 15:00,2025-03-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-09 15:00,2025-03-09 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-10 01:00,2025-03-10 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-10 15:00,2025-03-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-11 01:00,2025-03-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-11 14:00,2025-03-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-12 15:00,2025-03-12 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-13 01:00,2025-03-13 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-13 15:00,2025-03-13 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-13 20:00,2025-03-14 10:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-15 14:00,2025-03-15 16:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-16 15:00,2025-03-16 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-17 16:00,2025-03-17 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-18 04:00,2025-03-18 08:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-18 14:00,2025-03-18 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-18 23:00,2025-03-19 07:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-19 14:00,2025-03-19 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-20 15:00,2025-03-20 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-21 15:00,2025-03-21 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-22 09:00,2025-03-22 11:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-23 15:00,2025-03-23 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-24 14:00,2025-03-24 17:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-25 14:00,2025-03-25 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-26 14:00,2025-03-26 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-27 01:00,2025-03-27 05:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-27 14:00,2025-03-27 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-28 01:00,2025-03-28 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-28 14:00,2025-03-28 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-03-31 19:00,2025-04-01 01:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-01 09:00,2025-04-01 11:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-03 15:00,2025-04-03 15:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-04 13:00,2025-04-04 15:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-06 14:00,2025-04-06 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-07 14:00,2025-04-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-08 01:00,2025-04-08 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-08 14:00,2025-04-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-09 14:00,2025-04-09 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-10 14:00,2025-04-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-11 01:00,2025-04-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,all,2025-04-11 14:00,2025-04-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S01,ghi_wm2,2025-04-11 23:10,2025-04-11 23:50,shared_bright_sky,keep,"Above the clear-sky estimate, also at 7 other stations at overlapping times; shared sky or model limit is more likely."
+S02,all,2025-03-01 15:00,2025-03-01 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-02 00:00,2025-03-02 06:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-02 15:00,2025-03-02 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-03 00:00,2025-03-03 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-03 15:00,2025-03-03 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-04 16:00,2025-03-04 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-06 18:00,2025-03-06 21:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-07 11:00,2025-03-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-08 15:00,2025-03-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-09 15:00,2025-03-09 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-10 01:00,2025-03-10 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-10 15:00,2025-03-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-11 01:00,2025-03-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-11 14:00,2025-03-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-12 15:00,2025-03-12 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-13 01:00,2025-03-13 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-13 15:00,2025-03-13 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-13 20:00,2025-03-14 10:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-15 14:00,2025-03-15 16:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-16 15:00,2025-03-16 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-17 16:00,2025-03-17 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-18 04:00,2025-03-18 08:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-18 14:00,2025-03-18 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-18 23:00,2025-03-19 07:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-19 14:00,2025-03-19 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-20 15:00,2025-03-20 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-21 15:00,2025-03-21 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,pressure_hpa,2025-03-21 17:20,2025-04-11 23:50,calibration_step,correct,Subtract +6.71 from pressure_hpa. Offset from peers persists to the end of the data; daily scatter 0.39 outside and 0.20 inside. Assumes the side farther from peers is wrong; confirm in maintenance records. Dated maintenance note near boundary: maintenance_log.md:8 (check; not proof).
+S02,all,2025-03-22 09:00,2025-03-22 11:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-22 15:00,2025-03-22 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-23 15:00,2025-03-23 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-25 14:00,2025-03-25 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-26 14:00,2025-03-26 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-27 01:00,2025-03-27 05:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-27 14:00,2025-03-27 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-28 01:00,2025-03-28 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-28 14:00,2025-03-28 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-03-31 19:00,2025-04-01 01:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-01 09:00,2025-04-01 11:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-03 15:00,2025-04-03 15:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-04 13:00,2025-04-04 15:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-05 02:00,2025-04-05 02:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-06 14:00,2025-04-06 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-07 14:00,2025-04-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-08 01:00,2025-04-08 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-08 14:00,2025-04-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-09 14:00,2025-04-09 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-10 14:00,2025-04-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-11 01:00,2025-04-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,all,2025-04-11 14:00,2025-04-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S02,ghi_wm2,2025-04-11 23:10,2025-04-11 23:50,shared_bright_sky,keep,"Above the clear-sky estimate, also at 7 other stations at overlapping times; shared sky or model limit is more likely."
+S03,all,2025-03-01 15:00,2025-03-01 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-02 00:00,2025-03-02 06:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-02 15:00,2025-03-02 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-03 00:00,2025-03-03 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-03 15:00,2025-03-03 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-04 16:00,2025-03-04 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,temp_c,2025-03-05 14:20,2025-03-05 14:20,isolated_spike,exclude,largest departure from local median 36.5; no matching change at peers or in related channels. Dated maintenance note near boundary: maintenance_log.md:4 (check; not proof).
+S03,all,2025-03-06 18:00,2025-03-06 21:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-07 11:00,2025-03-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-08 15:00,2025-03-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-09 15:00,2025-03-09 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-10 01:00,2025-03-10 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-10 15:00,2025-03-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-11 01:00,2025-03-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-11 14:00,2025-03-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,temp_c,2025-03-12 03:40,2025-03-12 03:40,outside_plausible_limits,exclude,range 85 to 85; limits -40 to 60.
+S03,all,2025-03-12 15:00,2025-03-12 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-13 01:00,2025-03-13 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-13 15:00,2025-03-13 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-13 20:00,2025-03-14 10:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-15 14:00,2025-03-15 16:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-16 15:00,2025-03-16 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-17 16:00,2025-03-17 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-18 04:00,2025-03-18 08:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S03,temp_c,2025-03-18 06:00,2025-03-21 14:00,stuck_value,exclude,value 6.5 unchanged for 80.2 h.
+S03,all,2025-03-18 14:00,2025-03-18 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S03,all,2025-03-18 23:00,2025-03-19 07:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S03,all,2025-03-19 14:00,2025-03-19 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S03,temp_c,2025-03-21 14:10,2025-03-21 14:20,rapid_change_with_other_channels,keep,"rh_pct also changed within 30 min; possible local weather, not independently verified."
+S03,all,2025-03-21 15:00,2025-03-21 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-22 15:00,2025-03-22 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-23 15:00,2025-03-23 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-25 14:00,2025-03-25 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-26 14:00,2025-03-26 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-27 01:00,2025-03-27 05:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-27 14:00,2025-03-27 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-28 01:00,2025-03-28 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-28 14:00,2025-03-28 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-03-31 19:00,2025-04-01 01:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-01 09:00,2025-04-01 11:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,temp_c,2025-04-02 22:10,2025-04-02 22:10,isolated_spike,exclude,largest departure from local median 48.6; no matching change at peers or in related channels.
+S03,all,2025-04-03 15:00,2025-04-03 15:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-04 13:00,2025-04-04 15:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-05 02:00,2025-04-05 02:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-06 14:00,2025-04-06 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-07 14:00,2025-04-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-08 01:00,2025-04-08 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,temp_c,2025-04-08 09:50,2025-04-08 09:50,outside_plausible_limits+isolated_spike,exclude,range 85 to 85; limits -40 to 60. Also: largest departure from local median 84.3; no matching change at peers or in related channels. Dated maintenance note near boundary: maintenance_log.md:14 (check; not proof).
+S03,all,2025-04-08 14:00,2025-04-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-09 14:00,2025-04-09 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-10 14:00,2025-04-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-11 01:00,2025-04-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,all,2025-04-11 14:00,2025-04-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S03,ghi_wm2,2025-04-11 23:20,2025-04-11 23:50,shared_bright_sky,keep,"Above the clear-sky estimate, also at 7 other stations at overlapping times; shared sky or model limit is more likely."
+S04,all,2025-03-01 15:00,2025-03-01 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-02 00:00,2025-03-02 06:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-02 15:00,2025-03-02 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-03 00:00,2025-03-03 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-03 15:00,2025-03-03 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-04 16:00,2025-03-04 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-06 18:00,2025-03-06 21:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-07 11:00,2025-03-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-08 15:00,2025-03-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-09 15:00,2025-03-09 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-10 01:00,2025-03-10 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-10 15:00,2025-03-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-11 01:00,2025-03-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-11 14:00,2025-03-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-12 15:00,2025-03-12 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-13 01:00,2025-03-13 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-13 15:00,2025-03-13 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-13 20:00,2025-03-14 10:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-15 14:00,2025-03-15 16:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-16 15:00,2025-03-16 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-17 16:00,2025-03-17 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-18 04:00,2025-03-18 08:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-18 14:00,2025-03-18 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-18 23:00,2025-03-19 07:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-19 14:00,2025-03-19 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-20 15:00,2025-03-20 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-21 15:00,2025-03-21 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-22 09:00,2025-03-22 11:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-22 15:00,2025-03-22 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-23 15:00,2025-03-23 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-24 14:00,2025-03-24 17:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-25 14:00,2025-03-25 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-26 14:00,2025-03-26 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-27 01:00,2025-03-27 05:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-27 14:00,2025-03-27 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-28 01:00,2025-03-28 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-03-28 14:00,2025-03-28 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,rain_mm,2025-03-29 03:10,2025-03-30 06:50,suspected_rain_gauge_failure,exclude,"2 of 2 complete misses while peers recorded rain; blockage suspected, not confirmed. Do not replace with peer values."
+S04,all,2025-03-31 19:00,2025-04-01 01:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-01 09:00,2025-04-01 11:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-04 13:00,2025-04-04 15:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-05 02:00,2025-04-05 02:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-06 14:00,2025-04-06 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-07 14:00,2025-04-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-08 01:00,2025-04-08 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-08 14:00,2025-04-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-09 14:00,2025-04-09 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-10 14:00,2025-04-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,all,2025-04-11 14:00,2025-04-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S04,ghi_wm2,2025-04-11 23:10,2025-04-11 23:50,shared_bright_sky,keep,"Above the clear-sky estimate, also at 7 other stations at overlapping times; shared sky or model limit is more likely."
+S05,metadata,2025-03-01 00:00,2025-04-11 23:00,gps_location_mismatch,exclude,"1146 line(s), first at file line 1. Median distance 20454 m from metadata; 1146 of 1146 usable lines. Could be moved station, wrong metadata or GPS error Applies to location/GPS metadata only; verify on site. Sensor values are not excluded by this flag."
+S05,all,2025-03-01 15:00,2025-03-01 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-02 15:00,2025-03-02 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-03 15:00,2025-03-03 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-04 16:00,2025-03-04 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-06 18:00,2025-03-06 21:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-07 11:00,2025-03-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,rh_pct,2025-03-07 12:10,2025-03-07 16:00,rh_slightly_above_100,correct,Set only rh_pct values above 100 in this interval to 100.0. Assumes saturation overshoot within 3 points; not checked against a datasheet.
+S05,rh_pct,2025-03-07 16:30,2025-03-08 02:10,outside_plausible_limits+saturated_while_peers_dry,exclude,"range 101 to 101; limits 0 to 100. Also: Near saturation while peers were much drier, with values above 100 in the same period; sensor stuck high is suspected. Dated maintenance note near boundary: maintenance_log.md:5 (check; not proof)."
+S05,rh_pct,2025-03-08 02:30,2025-03-08 08:50,rh_slightly_above_100,correct,Set only rh_pct values above 100 in this interval to 100.0. Assumes saturation overshoot within 3 points; not checked against a datasheet. Dated maintenance note near boundary: maintenance_log.md:5 (check; not proof).
+S05,rh_pct,2025-03-08 09:10,2025-03-11 00:00,outside_plausible_limits+saturated_while_peers_dry,exclude,"range 101 to 102; limits 0 to 100. Also: Near saturation while peers were much drier, with values above 100 in the same period; sensor stuck high is suspected. Dated maintenance note near boundary: maintenance_log.md:5 (check; not proof)."
+S05,all,2025-03-08 15:00,2025-03-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-09 15:00,2025-03-09 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-10 15:00,2025-03-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-11 14:00,2025-03-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-12 15:00,2025-03-12 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-13 15:00,2025-03-13 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-13 20:00,2025-03-14 10:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-15 14:00,2025-03-15 16:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-16 15:00,2025-03-16 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-17 16:00,2025-03-17 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-18 04:00,2025-03-18 08:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-18 23:00,2025-03-19 07:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-19 14:00,2025-03-19 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-20 15:00,2025-03-20 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-22 09:00,2025-03-22 11:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-22 15:00,2025-03-22 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-24 14:00,2025-03-24 17:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-25 14:00,2025-03-25 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-26 14:00,2025-03-26 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-27 14:00,2025-03-27 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-28 14:00,2025-03-28 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-03-31 19:00,2025-04-01 01:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-01 09:00,2025-04-01 11:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-03 15:00,2025-04-03 15:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-04 13:00,2025-04-04 15:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-05 02:00,2025-04-05 02:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-06 14:00,2025-04-06 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-07 14:00,2025-04-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-08 14:00,2025-04-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-09 14:00,2025-04-09 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-10 14:00,2025-04-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,all,2025-04-11 14:00,2025-04-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S05,ghi_wm2,2025-04-11 23:20,2025-04-11 23:50,shared_bright_sky,keep,"Above the clear-sky estimate, also at 7 other stations at overlapping times; shared sky or model limit is more likely."
+S06,wind_dir_deg,2025-03-01 00:00,2025-04-11 17:50,persistent_difference_unverified,keep,median residual to peers -35.17 units. Siting and calibration cannot be separated; retained but not verified. Report separately from network averages.
+S06,all,2025-03-01 15:00,2025-03-01 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-02 00:00,2025-03-02 06:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-02 15:00,2025-03-02 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-03 00:00,2025-03-03 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-03 15:00,2025-03-03 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-06 18:00,2025-03-06 21:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-07 11:00,2025-03-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-08 15:00,2025-03-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-09 15:00,2025-03-09 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-10 01:00,2025-03-10 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-10 15:00,2025-03-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-11 01:00,2025-03-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-11 14:00,2025-03-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-12 15:00,2025-03-12 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-13 01:00,2025-03-13 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-13 15:00,2025-03-13 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-13 20:00,2025-03-14 10:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-15 14:00,2025-03-15 16:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-16 15:00,2025-03-16 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-17 16:00,2025-03-17 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-18 04:00,2025-03-18 08:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-18 14:00,2025-03-18 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-18 23:00,2025-03-19 07:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-19 14:00,2025-03-19 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-20 15:00,2025-03-20 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-21 15:00,2025-03-21 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-22 09:00,2025-03-22 11:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-22 15:00,2025-03-22 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-23 15:00,2025-03-23 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-24 10:10,2025-04-11 17:50,logger_clock_offset,correct,"True UTC = timestamp_utc minus -21600 s. 508 agreeing GPS lines, median logger minus GPS -21599 s (scatter 1 s). Bounds: start CSV time jump, end to last record (no later good GPS line). Reused timestamps 36 to 0. Solar lag vs peers: -360 min before, +0 min after correction (17 days). start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-24 16:10 to 2025-04-11 23:50. Dated maintenance note near boundary: maintenance_log.md:9 (check; not proof)."
+S06,all,2025-03-24 10:10,2025-03-24 11:50,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-24 16:10 to 2025-03-24 17:50.
+S06,all,2025-03-24 14:00,2025-03-24 16:00,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S06,all,2025-03-25 08:00,2025-03-25 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-25 14:00 to 2025-03-25 17:50.
+S06,all,2025-03-26 08:00,2025-03-26 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-26 14:00 to 2025-03-26 17:50.
+S06,all,2025-03-26 19:00,2025-03-26 23:50,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-27 01:00 to 2025-03-27 05:50.
+S06,all,2025-03-27 08:00,2025-03-27 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-27 14:00 to 2025-03-27 17:50.
+S06,all,2025-03-27 19:00,2025-03-27 22:50,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-28 01:00 to 2025-03-28 04:50.
+S06,all,2025-03-28 08:00,2025-03-28 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-28 14:00 to 2025-03-28 17:50.
+S06,all,2025-03-31 13:00,2025-03-31 19:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-03-31 19:00 to 2025-04-01 01:50.
+S06,all,2025-04-01 03:00,2025-04-01 05:50,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-01 09:00 to 2025-04-01 11:50.
+S06,rh_pct,2025-04-02 07:00,2025-04-02 07:10,rapid_change_with_other_channels,keep,"temp_c also changed within 30 min; possible local weather, not independently verified. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-02 13:00 to 2025-04-02 13:10."
+S06,all,2025-04-03 09:00,2025-04-03 09:50,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-03 15:00 to 2025-04-03 15:50.
+S06,all,2025-04-04 07:00,2025-04-04 09:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-04 13:00 to 2025-04-04 15:50.
+S06,all,2025-04-04 20:00,2025-04-04 20:50,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-05 02:00 to 2025-04-05 02:50.
+S06,all,2025-04-06 08:00,2025-04-06 10:50,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-06 14:00 to 2025-04-06 16:50.
+S06,all,2025-04-07 08:00,2025-04-07 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-07 14:00 to 2025-04-07 17:50.
+S06,all,2025-04-07 19:00,2025-04-07 22:50,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-08 01:00 to 2025-04-08 04:50.
+S06,all,2025-04-08 08:00,2025-04-08 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-08 14:00 to 2025-04-08 17:50.
+S06,all,2025-04-09 08:00,2025-04-09 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-09 14:00 to 2025-04-09 17:50.
+S06,all,2025-04-10 08:00,2025-04-10 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-10 14:00 to 2025-04-10 17:50.
+S06,all,2025-04-10 19:00,2025-04-10 22:50,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-11 01:00 to 2025-04-11 04:50.
+S06,all,2025-04-11 08:00,2025-04-11 11:50,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-11 14:00 to 2025-04-11 17:50.
+S06,ghi_wm2,2025-04-11 17:00,2025-04-11 17:50,shared_bright_sky,keep,"Above the clear-sky estimate, also at 7 other stations at overlapping times; shared sky or model limit is more likely. start_utc/end_utc here are CSV logger times of the rows before the clock reset; true UTC 2025-04-11 23:00 to 2025-04-11 23:50."
+S07,all,2025-03-01 15:00,2025-03-01 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-02 00:00,2025-03-02 06:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-02 15:00,2025-03-02 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-03 00:00,2025-03-03 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-03 15:00,2025-03-03 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-04 16:00,2025-03-04 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-06 18:00,2025-03-06 21:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-07 11:00,2025-03-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-08 15:00,2025-03-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-09 15:00,2025-03-09 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-10 01:00,2025-03-10 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-10 15:00,2025-03-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-11 01:00,2025-03-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-11 14:00,2025-03-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-12 15:00,2025-03-12 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-13 01:00,2025-03-13 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-13 15:00,2025-03-13 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-13 20:00,2025-03-14 10:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-15 14:00,2025-03-15 16:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-16 15:00,2025-03-16 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-17 16:00,2025-03-17 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-18 04:00,2025-03-18 08:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-18 14:00,2025-03-18 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-18 23:00,2025-03-19 07:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-19 14:00,2025-03-19 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-21 15:00,2025-03-21 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-22 09:00,2025-03-22 11:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-22 15:00,2025-03-22 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-23 15:00,2025-03-23 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-24 14:00,2025-03-24 17:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-25 14:00,2025-03-25 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,all,2025-03-26 14:00,2025-03-26 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S07,wind_kmh,2025-03-27 00:00,2025-04-11 23:50,step_change,exclude,Difference from peers changed level over this period; not steady or not additive enough to correct. The side farther from peers is assumed faulty; boundaries are approximate. Dated maintenance note near boundary: maintenance_log.md:10 (check; not proof).
+S07,all,2025-03-27 01:00,2025-03-27 05:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-03-27 14:00,2025-03-27 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-03-28 01:00,2025-03-28 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-03-28 14:00,2025-03-28 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-03-31 19:00,2025-04-01 01:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-01 09:00,2025-04-01 11:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-03 15:00,2025-04-03 15:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-04 13:00,2025-04-04 15:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-06 14:00,2025-04-06 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-07 14:00,2025-04-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-08 01:00,2025-04-08 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-08 14:00,2025-04-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-09 14:00,2025-04-09 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-10 14:00,2025-04-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-11 01:00,2025-04-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,all,2025-04-11 14:00,2025-04-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather. Channels excluded by other rows are not covered.
+S07,ghi_wm2,2025-04-11 23:20,2025-04-11 23:50,shared_bright_sky,keep,"Above the clear-sky estimate, also at 7 other stations at overlapping times; shared sky or model limit is more likely."
+S08,all,2025-03-01 15:00,2025-03-01 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-02 00:00,2025-03-02 06:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-02 15:00,2025-03-02 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-03 00:00,2025-03-03 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-03 15:00,2025-03-03 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-04 16:00,2025-03-04 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-06 18:00,2025-03-06 21:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-07 11:00,2025-03-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-08 15:00,2025-03-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-09 15:00,2025-03-09 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-10 01:00,2025-03-10 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-10 15:00,2025-03-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-11 01:00,2025-03-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-11 14:00,2025-03-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-12 15:00,2025-03-12 18:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-13 15:00,2025-03-13 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-13 20:00,2025-03-14 10:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-15 14:00,2025-03-15 16:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-16 14:00,2025-03-18 01:30,missing_timestamps,exclude,214 expected records absent versus network time span. Leave as a gap; do not interpolate; mark summaries as incomplete. Dated maintenance note near boundary: maintenance_log.md:7 (check; not proof).
+S08,all,2025-03-18 04:00,2025-03-18 08:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-18 14:00,2025-03-18 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-18 23:00,2025-03-19 07:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-19 14:00,2025-03-19 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-20 15:00,2025-03-20 16:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-22 09:00,2025-03-22 11:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-22 15:00,2025-03-22 17:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-24 14:00,2025-03-24 17:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-25 14:00,2025-03-25 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-26 14:00,2025-03-26 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-27 01:00,2025-03-27 05:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-27 14:00,2025-03-27 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-28 01:00,2025-03-28 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-28 14:00,2025-03-28 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-03-31 19:00,2025-04-01 01:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-01 09:00,2025-04-01 11:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-03 15:00,2025-04-03 15:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-04 13:00,2025-04-04 15:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-05 00:00,2025-04-05 23:50,exact_duplicate_rows,correct,Keep one copy of each row and delete the byte-identical repeats; no values change. Dated maintenance note near boundary: maintenance_log.md:13 (check; not proof).
+S08,all,2025-04-05 02:00,2025-04-05 02:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-06 14:00,2025-04-06 16:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-07 14:00,2025-04-07 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-08 01:00,2025-04-08 04:59,network_weather_event,keep,Up to 7 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-08 14:00,2025-04-08 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-09 14:00,2025-04-09 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-10 14:00,2025-04-10 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-11 01:00,2025-04-11 04:59,network_weather_event,keep,Up to 6 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,all,2025-04-11 14:00,2025-04-11 17:59,network_weather_event,keep,Up to 8 of 8 stations changed sharply within one hour; consistent with real weather.
+S08,ghi_wm2,2025-04-11 23:30,2025-04-11 23:50,shared_bright_sky,keep,"Above the clear-sky estimate, also at 7 other stations at overlapping times; shared sky or model limit is more likely."

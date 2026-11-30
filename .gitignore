@@ -1,0 +1,33 @@
+# Confidential company data and raw GPS
+ridgeline_data_pack*/
+*.nmea
+*.zip
+# All CSV files are private EXCEPT the required flags.csv at the project root
+*.csv
+!/flags.csv
+
+# Private outputs and your local review notes
+eda_output*/
+validation_output*/
+review_decisions.json
+run_settings.json
+my_thresholds.json
+*.png
+*.pdf
+*.log
+
+# Backups
+*backup*/
+*Backup*/
+*.bak
+
+# Environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# flags.csv, report.html and ai_logs/ are NOT ignored: they are deliverables.
+# They can contain confidential information. Commit them only if the company permits.
