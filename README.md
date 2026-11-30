@@ -1,6 +1,6 @@
 Uzair Shaikh
-[My email address]
-Video: [My recording link]
+uzairmohsinsk@gmail.com
+## Video: https://drive.google.com/file/d/1lDRTSsJ10IMECYYICXsawawunV5MPSOd/view?usp=sharing
 Run: python checker.py ridgeline_data_pack
 
 # Ridgeline weather data quality checker
